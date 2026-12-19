@@ -14,7 +14,7 @@ mkdir -p "$OUT" "$LAT" "$LOG"
 
 head -21 "$BENCH/pairs_val.csv" > "$BENCH/pairs_val20.csv"
 
-for A in 0.2 0.4 0.6 0.8 1.0; do
+for A in 0.1 0.2 0.4 0.6 0.8 1.0; do
   $PY run_stage.py --name "tune_diffusest_a$A" --note "50 val pairs" \
     --log "$LOG/tune_diffusest_a$A.log" -- \
     $PY run_diffusest.py --pairs "$BENCH/pairs_val.csv" \

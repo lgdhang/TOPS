@@ -66,6 +66,12 @@ gen "noquant_beta0.8" $PY run_batch.py --pairs "$BENCH/pairs_main.csv" \
     --num_prototypes 32 --quant_mode none --beta 0.8 --blocks 4-11
 gen "diffusest_a0.6" $PY run_diffusest.py --pairs "$BENCH/pairs_main.csv" \
     --out_dir "$OUT/trade500/diffusest_a0.6" --model_dir $BLIP --latents_dir $LAT --alpha 0.6
+gen "diffusest_a0.1" $PY run_diffusest.py --pairs "$BENCH/pairs_main.csv" \
+    --out_dir "$OUT/trade500/diffusest_a0.1" --model_dir $BLIP --latents_dir $LAT --alpha 0.1
+gen "diffusest_a0.9" $PY run_diffusest.py --pairs "$BENCH/pairs_main.csv" \
+    --out_dir "$OUT/trade500/diffusest_a0.9" --model_dir $BLIP --latents_dir $LAT --alpha 0.9
+gen "diffusest_a0.95" $PY run_diffusest.py --pairs "$BENCH/pairs_main.csv" \
+    --out_dir "$OUT/trade500/diffusest_a0.95" --model_dir $BLIP --latents_dir $LAT --alpha 0.95
 echo "TRADE500_GEN_DONE $(date +%H:%M)"
 
 complete () {  # dir -> 0 when the directory holds the 500 results
@@ -98,7 +104,7 @@ for B in 0.2 0.4 0.6 0.8 1.0; do
   D="$OUT/trade500/noquant_beta$B"; [ "$B" = "0.6" ] && D="$OUT/main/ours_noquant"
   ev "t500_noquant_beta$B" "$D"; add "t500_noquant_beta$B" "$D"
 done
-for A in 0.4 0.6 0.8 1.0; do
+for A in 0.1 0.4 0.6 0.8 0.9 0.95 1.0; do
   D="$OUT/trade500/diffusest_a$A"; [ "$A" = "0.8" ] && D="$OUT/main/diffusest"
   ev "t500_diffusest_a$A" "$D"; add "t500_diffusest_a$A" "$D"
 done
