@@ -1,0 +1,13 @@
+{
+  "method": "tune_diffusest_a1.0",
+  "n_pairs": 50,
+  "missing": 0,
+  "fid_art_style_used": 27.775873968166337,
+  "fid_inception_style_used": 428.8489633796153,
+  "artfid_style_used": 42.4220596000848,
+  "n_ref_style_used": 5,
+  "fid_art_style_pool": 18.913418636702634,
+  "fid_inception_style_pool": 324.9288389652929,
+  "artfid_style_pool": 29.356822773903367,
+  "n_ref_style_pool": 100
+}

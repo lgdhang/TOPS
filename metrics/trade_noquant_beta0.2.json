@@ -1,0 +1,13 @@
+{
+  "method": "trade_noquant_beta0.2",
+  "n_pairs": 100,
+  "missing": 0,
+  "fid_art_style_used": 16.192876829684533,
+  "fid_inception_style_used": 297.26832481876244,
+  "artfid_style_used": 26.7059376234854,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 13.70160053426239,
+  "fid_inception_style_pool": 240.1581289380418,
+  "artfid_style_pool": 22.836203081239375,
+  "n_ref_style_pool": 100
+}

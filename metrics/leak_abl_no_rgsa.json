@@ -1,0 +1,26 @@
+{
+  "method": "abl_no_rgsa",
+  "n_pairs": 50,
+  "per_permutation": {
+    "0": {
+      "ls_lpips_mean": 0.27848318189382554,
+      "ls_ssc_mean": 0.0749691223166883,
+      "lpips_content_orig": 0.6518754011392593,
+      "lpips_content_perm": 0.6548667800426483,
+      "n": 50
+    },
+    "1": {
+      "ls_lpips_mean": 0.27262097358703613,
+      "ls_ssc_mean": 0.07480287137906999,
+      "lpips_content_orig": 0.6518754011392593,
+      "lpips_content_perm": 0.6565984904766082,
+      "n": 50
+    }
+  },
+  "ls_lpips_mean": 0.27555207774043083,
+  "ls_ssc_mean": 0.07488599684787914,
+  "ls_lpips_ci95": [
+    0.26370060017704966,
+    0.2877615837678313
+  ]
+}

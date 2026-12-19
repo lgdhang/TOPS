@@ -1,0 +1,26 @@
+{
+  "method": "nsweep_N64",
+  "n_pairs": 50,
+  "per_permutation": {
+    "0": {
+      "ls_lpips_mean": 0.1669139052927494,
+      "ls_ssc_mean": 0.024193413150496782,
+      "lpips_content_orig": 0.48643507063388824,
+      "lpips_content_perm": 0.4828133994340897,
+      "n": 50
+    },
+    "1": {
+      "ls_lpips_mean": 0.1480448505282402,
+      "ls_ssc_mean": 0.02528413289284799,
+      "lpips_content_orig": 0.48643507063388824,
+      "lpips_content_perm": 0.48377577602863314,
+      "n": 50
+    }
+  },
+  "ls_lpips_mean": 0.1574793779104948,
+  "ls_ssc_mean": 0.024738773021672388,
+  "ls_lpips_ci95": [
+    0.1482641900368035,
+    0.1671381414178759
+  ]
+}

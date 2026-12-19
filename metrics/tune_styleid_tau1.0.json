@@ -1,0 +1,13 @@
+{
+  "method": "tune_styleid_tau1.0",
+  "n_pairs": 50,
+  "missing": 0,
+  "fid_art_style_used": 26.448079858259753,
+  "fid_inception_style_used": 424.81118825450045,
+  "artfid_style_used": 41.18350894966359,
+  "n_ref_style_used": 5,
+  "fid_art_style_pool": 19.27028099802543,
+  "fid_inception_style_pool": 323.3267905204532,
+  "artfid_style_pool": 30.413832341105106,
+  "n_ref_style_pool": 100
+}

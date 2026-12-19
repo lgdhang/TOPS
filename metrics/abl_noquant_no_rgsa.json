@@ -1,0 +1,13 @@
+{
+  "method": "abl_noquant_no_rgsa",
+  "n_pairs": 100,
+  "missing": 0,
+  "fid_art_style_used": 15.956753541615024,
+  "fid_inception_style_used": 286.4185293017571,
+  "artfid_style_used": 27.17955966226617,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 13.559823271172077,
+  "fid_inception_style_pool": 227.23077719661833,
+  "artfid_style_pool": 23.337579584422155,
+  "n_ref_style_pool": 100
+}

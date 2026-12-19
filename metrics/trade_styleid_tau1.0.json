@@ -1,0 +1,13 @@
+{
+  "method": "trade_styleid_tau1.0",
+  "n_pairs": 100,
+  "missing": 0,
+  "fid_art_style_used": 23.369880210157834,
+  "fid_inception_style_used": 351.83920108669673,
+  "artfid_style_used": 35.15265670474431,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 20.418762534750222,
+  "fid_inception_style_pool": 294.2807809443696,
+  "artfid_style_pool": 30.89577790007681,
+  "n_ref_style_pool": 100
+}

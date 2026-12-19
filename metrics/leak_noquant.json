@@ -1,0 +1,26 @@
+{
+  "method": "noquant",
+  "n_pairs": 100,
+  "per_permutation": {
+    "0": {
+      "ls_lpips_mean": 0.15695145569741725,
+      "ls_ssc_mean": 0.02022433148260461,
+      "lpips_content_orig": 0.47773480623960496,
+      "lpips_content_perm": 0.4828825196623802,
+      "n": 100
+    },
+    "1": {
+      "ls_lpips_mean": 0.1384707735478878,
+      "ls_ssc_mean": 0.023818416292779147,
+      "lpips_content_orig": 0.47773480623960496,
+      "lpips_content_perm": 0.4846318396925926,
+      "n": 100
+    }
+  },
+  "ls_lpips_mean": 0.14771111462265252,
+  "ls_ssc_mean": 0.02202137388769188,
+  "ls_lpips_ci95": [
+    0.14126686727162452,
+    0.15426798154320567
+  ]
+}

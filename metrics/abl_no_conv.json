@@ -1,0 +1,13 @@
+{
+  "method": "abl_no_conv",
+  "n_pairs": 100,
+  "missing": 0,
+  "fid_art_style_used": 17.45534778248743,
+  "fid_inception_style_used": 305.0803144237466,
+  "artfid_style_used": 30.043924286375802,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 14.10451446256917,
+  "fid_inception_style_pool": 246.69478429142669,
+  "artfid_style_pool": 24.58901854596928,
+  "n_ref_style_pool": 100
+}

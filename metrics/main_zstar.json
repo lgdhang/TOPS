@@ -1,0 +1,13 @@
+{
+  "method": "main_zstar",
+  "n_pairs": 500,
+  "missing": 0,
+  "fid_art_style_used": 20.38940532598189,
+  "fid_inception_style_used": 342.419349140514,
+  "artfid_style_used": 30.72375329792557,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 15.015446840388309,
+  "fid_inception_style_pool": 248.56732712565278,
+  "artfid_style_pool": 23.00459644300765,
+  "n_ref_style_pool": 100
+}

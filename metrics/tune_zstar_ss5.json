@@ -1,0 +1,13 @@
+{
+  "method": "tune_zstar_ss5",
+  "n_pairs": 20,
+  "missing": 0,
+  "fid_art_style_used": 28.075598833440115,
+  "fid_inception_style_used": 427.69742540870936,
+  "artfid_style_used": 43.94062255413205,
+  "n_ref_style_used": 5,
+  "fid_art_style_pool": 23.459511707123323,
+  "fid_inception_style_pool": 366.573964302557,
+  "artfid_style_pool": 36.96454122709182,
+  "n_ref_style_pool": 100
+}

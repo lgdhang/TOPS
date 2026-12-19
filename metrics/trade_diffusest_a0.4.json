@@ -1,0 +1,13 @@
+{
+  "method": "trade_diffusest_a0.4",
+  "n_pairs": 100,
+  "missing": 0,
+  "fid_art_style_used": 13.09197538587792,
+  "fid_inception_style_used": 234.52208478661245,
+  "artfid_style_used": 23.97345775462951,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 12.74251524249809,
+  "fid_inception_style_pool": 216.0437888393849,
+  "artfid_style_pool": 23.378951466132953,
+  "n_ref_style_pool": 100
+}

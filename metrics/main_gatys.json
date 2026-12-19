@@ -1,0 +1,13 @@
+{
+  "method": "gatys",
+  "n_pairs": 500,
+  "missing": 0,
+  "fid_art_style_used": 29.87265811578063,
+  "fid_inception_style_used": 382.76248898862144,
+  "artfid_style_used": 33.49645653495466,
+  "n_ref_style_used": 20,
+  "fid_art_style_pool": 25.843289128223795,
+  "fid_inception_style_pool": 339.56341512122935,
+  "artfid_style_pool": 29.124640455859033,
+  "n_ref_style_pool": 100
+}

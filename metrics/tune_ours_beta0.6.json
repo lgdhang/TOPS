@@ -1,0 +1,13 @@
+{
+  "method": "nsweep_N32_s0",
+  "n_pairs": 50,
+  "missing": 0,
+  "fid_art_style_used": 25.015284111343682,
+  "fid_inception_style_used": 385.00435738305697,
+  "artfid_style_used": 40.18754391093151,
+  "n_ref_style_used": 5,
+  "fid_art_style_pool": 17.070008837060982,
+  "fid_inception_style_pool": 284.78438324449394,
+  "artfid_style_pool": 27.913947451131687,
+  "n_ref_style_pool": 100
+}

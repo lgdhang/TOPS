@@ -1,0 +1,26 @@
+{
+  "method": "budget_pool",
+  "n_pairs": 50,
+  "per_permutation": {
+    "0": {
+      "ls_lpips_mean": 0.1556685322523117,
+      "ls_ssc_mean": 0.025567849156504962,
+      "lpips_content_orig": 0.525891182422638,
+      "lpips_content_perm": 0.5416756016016007,
+      "n": 50
+    },
+    "1": {
+      "ls_lpips_mean": 0.13441088676452637,
+      "ls_ssc_mean": 0.027597350024152548,
+      "lpips_content_orig": 0.525891182422638,
+      "lpips_content_perm": 0.5427216613292694,
+      "n": 50
+    }
+  },
+  "ls_lpips_mean": 0.14503970950841905,
+  "ls_ssc_mean": 0.026582599590328757,
+  "ls_lpips_ci95": [
+    0.13476945293135942,
+    0.1556700338535011
+  ]
+}
