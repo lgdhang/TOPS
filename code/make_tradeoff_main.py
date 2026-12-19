@@ -21,8 +21,10 @@ OURS = [("0.2", "t500_ours_beta0.2"), ("0.4", "t500_ours_beta0.4"),
 NOQ = [("0.2", "t500_noquant_beta0.2"), ("0.4", "t500_noquant_beta0.4"),
        ("0.6", "t500_noquant_beta0.6"), ("0.8", "t500_noquant_beta0.8"),
        ("1.0", "t500_noquant_beta1.0")]
-DST = [("0.4", "t500_diffusest_a0.4"), ("0.6", "t500_diffusest_a0.6"),
-       ("0.8", "t500_diffusest_a0.8"), ("1.0", "t500_diffusest_a1.0")]
+DST = [("0.1", "t500_diffusest_a0.1"), ("0.4", "t500_diffusest_a0.4"),
+       ("0.6", "t500_diffusest_a0.6"), ("0.8", "t500_diffusest_a0.8"),
+       ("0.9", "t500_diffusest_a0.9"), ("0.95", "t500_diffusest_a0.95"),
+       ("1.0", "t500_diffusest_a1.0")]
 SID = [("1.0", "t500_styleid_tau1.0"), ("2.0", "t500_styleid_tau2.0")]
 GROUPS = [("Ours", r"\beta", OURS, "#1f77b4", "o", "Ours, prototypes ($\\beta$)"),
           ("Ours (hard injection)", r"\beta", NOQ, "#2ca02c", "^",
