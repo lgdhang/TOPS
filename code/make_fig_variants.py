@@ -58,5 +58,5 @@ for j, (r, g) in enumerate(zip(picks, genres), start=1):
             axes[i][j].text(0.5, 0.5, "missing", ha="center", va="center", fontsize=8)
 
 fig.subplots_adjust(left=0.01, right=0.99, top=0.95, bottom=0.01, wspace=0.03, hspace=0.03)
-fig.savefig(out_pdf)
+fig.savefig(out_pdf, dpi=int(os.environ.get("FIG_DPI", "300")))
 print("wrote", out_pdf, "content", os.path.basename(content), "styles", n)

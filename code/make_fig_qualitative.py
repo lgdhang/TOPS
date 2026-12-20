@@ -79,7 +79,8 @@ def main():
                 ax.set_title(LABELS[j], fontsize=9)
     fig.subplots_adjust(left=0.01, right=0.99, top=0.96, bottom=0.01,
                         wspace=0.03, hspace=0.03)
-    fig.savefig(a.out_pdf, bbox_inches="tight")
+    fig.savefig(a.out_pdf, bbox_inches="tight",
+                dpi=int(os.environ.get("FIG_DPI", "300")))
     if a.out_png:
         fig.savefig(a.out_png, dpi=140, bbox_inches="tight")
     print("rows:", [r["pair_id"] for r in rows])

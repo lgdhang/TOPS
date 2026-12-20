@@ -41,5 +41,6 @@ for i, r in enumerate(rows):
         if i == 0:
             ax.set_title(name, fontsize=8)
 fig.tight_layout()
-fig.savefig(out_pdf, bbox_inches="tight")
+fig.savefig(out_pdf, bbox_inches="tight",
+            dpi=int(os.environ.get("FIG_DPI", "300")))
 print("wrote", out_pdf)

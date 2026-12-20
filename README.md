@@ -43,6 +43,11 @@ The drivers in `scripts/` contain the absolute paths of the machine on which the
 were run; set the paths at the top of each script to your own layout. The Python entry points
 in `code/` take the benchmark root and the output directory as arguments.
 
+The interpolation grid (`--interp_alpha`) blends the query embeddings of the two style
+references with the same weight that Eq. (13) uses for the attention outputs, so that
+$\alpha=1$ and $\alpha=0$ reproduce the two single-style results and the intermediate
+columns interpolate between them.
+
 ## License
 
 MIT, see `LICENSE`.

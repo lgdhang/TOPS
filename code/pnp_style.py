@@ -49,7 +49,10 @@ class PNP(nn.Module):
         content_step = self.init_pnp(conv_injection_t=pnp_f_t, qk_injection_t=pnp_attn_t)
 
         cond_subject, tgt_subject, text_prompt_input = "", "", ""
-        cond_image = load_square(style_files[0])
+        # Every reference contributes a query embedding; they are blended with the
+        # same alpha as the attention mixture, so alpha = 1 / alpha = 0 reproduce the
+        # single-style results of Style 1 / Style 2.
+        cond_images = [load_square(p) for p in style_files]
         guidance_scale = self.config.guidance_scale
         num_inference_steps = self.config.ddim_steps
 
@@ -61,7 +64,7 @@ class PNP(nn.Module):
             content_latents,
             style_latents_list,
             text_prompt_input,
-            cond_image,
+            cond_images,
             cond_subject,
             tgt_subject,
             guidance_scale=guidance_scale,
@@ -87,7 +90,7 @@ class BLIP(BlipDiffusionPipeline):
         content_latents,
         style_latents_list,
         prompt: List[str],
-        reference_image: PIL.Image.Image,
+        reference_image,
         source_subject_category: List[str],
         target_subject_category: List[str],
         latents: Optional[torch.FloatTensor] = None,
@@ -107,9 +110,13 @@ class BLIP(BlipDiffusionPipeline):
         nt = n_total()
         n_style = nt - 3
 
-        reference_image = self.image_processor.preprocess(
-            reference_image, image_mean=self.config.mean, image_std=self.config.std,
-            return_tensors="pt")["pixel_values"].to(device)
+        if isinstance(reference_image, (list, tuple)):
+            ref_images = list(reference_image)
+        else:
+            ref_images = [reference_image]
+        ref_pixels = [self.image_processor.preprocess(
+            im, image_mean=self.config.mean, image_std=self.config.std,
+            return_tensors="pt")["pixel_values"].to(device) for im in ref_images]
 
         if isinstance(prompt, str):
             prompt = [prompt]
@@ -121,7 +128,12 @@ class BLIP(BlipDiffusionPipeline):
 
         prompt = self._build_prompt(prompts=prompt, tgt_subjects=target_subject_category,
                                     prompt_strength=prompt_strength, prompt_reps=prompt_reps)
-        query_embeds = self.get_query_embeddings(reference_image, source_subject_category)
+        alpha = CFG["interp_alpha"] if len(ref_pixels) > 1 else 1.0
+        query_embeds = None
+        for j, px in enumerate(ref_pixels):
+            w = alpha if j == 0 else (1.0 - alpha)
+            qe = self.get_query_embeddings(px, source_subject_category)
+            query_embeds = w * qe if query_embeds is None else query_embeds + w * qe
         text_embeddings = self.encode_prompt(query_embeds, prompt, device)
 
         do_cfg = guidance_scale > 1.0

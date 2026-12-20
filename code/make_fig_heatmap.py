@@ -38,5 +38,6 @@ for i, (tag, label) in enumerate(ROWS):
 fig.suptitle("Target-branch attention, up_blocks[2].attentions[1], t = 480",
              fontsize=9)
 fig.tight_layout(rect=(0, 0, 1, 0.96))
-fig.savefig(out_pdf, bbox_inches="tight")
+fig.savefig(out_pdf, bbox_inches="tight",
+            dpi=int(os.environ.get("FIG_DPI", "300")))
 print("wrote", out_pdf)

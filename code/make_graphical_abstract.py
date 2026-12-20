@@ -33,7 +33,8 @@ for r in rows:
     if len(picked) == n_rows:
         break
 
-fig = plt.figure(figsize=(7.2, 3.6))
+S = float(os.environ.get("FIG_SCALE", "1.0"))
+fig = plt.figure(figsize=(7.2 * S, 3.6 * S))
 gs = fig.add_gridspec(len(picked), 3, left=0.01, right=0.99, top=0.99,
                       bottom=0.20, wspace=0.02, hspace=0.02)
 titles = ["Content", "Style reference", "Ours"]
@@ -44,17 +45,18 @@ for i, r in enumerate(picked):
         ax.imshow(Image.open(p))
         ax.set_xticks([]); ax.set_yticks([])
         for s in ax.spines.values():
-            s.set_linewidth(0.4)
+            s.set_linewidth(0.4 * S)
         if i == 0:
-            ax.set_title(titles[j], fontsize=9)
+            ax.set_title(titles[j], fontsize=9 * S)
 
 fig.text(0.5, 0.105,
          "Training-free style transfer with a content-anchored attention track that preserves "
          "the content layout.\nStyle features are injected without quantization: ArtFID 20.18 "
          "at 2.75 s per image.",
-         ha="center", va="center", fontsize=8.2)
+         ha="center", va="center", fontsize=8.2 * S)
 fig.text(0.5, 0.03,
          "Topology-Free Prototype Stylization via Diffusion Models",
-         ha="center", va="center", fontsize=8.2, style="italic")
-fig.savefig(out_pdf, bbox_inches="tight")
+         ha="center", va="center", fontsize=8.2 * S, style="italic")
+fig.savefig(out_pdf, bbox_inches="tight",
+            dpi=int(os.environ.get("FIG_DPI", "300")))
 print("wrote", out_pdf, "with", len(picked), "rows")
